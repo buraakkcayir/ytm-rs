@@ -69,6 +69,7 @@ nav-showing-results-for = { $query } için sonuçlar gösteriliyor
 nav-did-you-mean = Bunu mu demek istediniz: { $query }?
 nav-show-all = Tümünü göster
 nav-albums-singles = Albümler ve single'lar
+nav-other-versions = Diğer sürümler
 nav-from-library = Kitaplığınızdan
 nav-featured-on = Öne Çıkanlar
 nav-similar-artists = Hayranlar şunu da beğenebilir:

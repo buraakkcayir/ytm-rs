@@ -7,6 +7,8 @@ player-time-show-length = { $time }. Şarkı süresini göster
 # For screen readers, a song marked E: { $title } is its title.
 player-song-explicit = { $title }, Uygunsuz içerik
 player-live = CANLI
+# Shown in place of the song length or progress bar while an artist live station is playing.
+player-station = İSTASYON
 
 # From the interface-wide catalog (#228).
 player-full-screen = Tam ekran
@@ -100,6 +102,13 @@ player-sleep-minutes = { $minutes } dk
 player-sleep-song-end = Şarkının sonu
 player-search-lyrics = Şarkı sözü ara…
 player-reset-lyrics = Otomatik şarkı sözlerine dön
+# How Now playing shows the song
+np-look-theme = Kapak
+np-look-record = Plak
+np-look-poster = Poster
+np-look-words = Yalnızca sözler
+np-look-previous = Önceki görünüm
+np-look-next = Sonraki görünüm
 # Sing: turns the singer down so you can sing along
 sing = Birlikte söyle
 sing-tip = Birlikte söyleyin: şarkıcının sesini kısın
@@ -120,6 +129,8 @@ sing-vocals = Vokal
 sing-preparing = Vokaller hazırlanıyor…
 sing-full = Tam vokal: hiçbir şey çalışmıyor.
 sing-failed = Birlikte söyle durdu: { $error }
+sing-on-cpu = Birlikte söyle GPU’da çalışamadı, bu yüzden CPU’da çalışıyor. Bu daha yavaştır ve daha fazla bellek kullanır.
+sing-try-gpu = GPU ile yeniden dene
 sing-out-of-step = Vokaller bu şarkıyla örtüşmedi, bu yüzden şarkı olduğu gibi çalıyor.
 sing-jam = Bunu yalnızca siz duyarsınız, Jam'deki diğerleri değil.
 sing-model = Hangi vokaller

@@ -24,6 +24,7 @@ ui-song = Şarkı
 ui-video = Video
 ui-artist = Sanatçı
 ui-album = Albüm
+ui-album-explicit = { $title }, Uygunsuz içerikli albüm
 ui-title = Başlık
 # Song info and Now playing: the playing song's audio. Codec names (Opus, AAC, MP3, FLAC) stay as they are.
 ui-audio-quality = Ses
@@ -128,4 +129,5 @@ ui-newest-first = Önce en yeni
 ui-oldest-first = Önce en eski
 ui-recent = En Son
 ui-most-played = En çok dinlenen
+ui-most-played-hint = Paylaşılan dinlemeler dahil bu bilgisayardaki dinleme geçmişinden sayılır
 ui-preview-album-cover = Albüm kapağını önizle

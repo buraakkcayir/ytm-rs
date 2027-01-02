@@ -63,3 +63,4 @@ recognize-cancel = İptal
 recognize-dismiss = Kapat
 toast-lyrics-saved = Şarkı sözleri kaydedildi
 toast-lyrics-reset-failed = Şarkı sözleri sıfırlanamadı
+toast-sing-on-cpu = Birlikte söyle GPU’da çalışamadı. Şimdilik CPU’da çalışıyor, bu daha yavaştır.
